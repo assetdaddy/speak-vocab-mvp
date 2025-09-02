@@ -1,0 +1,121 @@
+word,meaning_ko,pos,phonics,example_en,example_ko,image_asset,audio_asset,grade_level
+the,그/저,det,,,I see the cat.,나는 그 고양이를 봐요.,,1
+and,그리고,conj,,,Mom and Dad.,엄마 그리고 아빠.,,1
+a,하나의,det,,,I have a pen.,나는 펜이 하나 있어요.,,1
+to,"~로, ~하기",prep/marker,,,Go to school.,학교에 가요.,,1
+in,~안에,prep,,,The ball is in the box.,공이 상자 안에 있어요.,,1
+is,~이다,verb,,,This is red.,이건 빨간색이에요.,,1
+it,그것,pron,,,It is big.,그것은 커요.,,1
+you,"너, 여러분",pron,,,You are my friend.,너는 내 친구야.,,1
+I,나,pron,,,I am happy.,나는 행복해요.,,1
+see,보다,verb,,,I see a dog.,나는 강아지를 봐요.,,1
+like,좋아하다,verb,,,I like apples.,나는 사과를 좋아해요.,,1
+go,가다,verb,,,I go home.,나는 집에 가요.,,1
+can,~할 수 있다,aux,,,I can run.,나는 달릴 수 있어요.,,1
+we,우리,pron,,,We play.,우리는 놀아요.,,1
+up,위로,adv,,,Look up.,위를 보세요.,,1
+down,아래로,adv,,,Sit down.,앉으세요.,,1
+run,달리다,verb,,,I run fast.,나는 빨리 달려요.,,1
+big,큰,adj,,,A big box.,큰 상자.,,1
+red,빨간,adj,,,A red ball.,빨간 공.,,1
+one,하나,num,,,One cat.,고양이 한 마리.,,1
+after,~후에,prep,,,"After lunch, we read.",점심 후에 우리는 읽어요.,,2
+again,다시,adv,,,Try again.,다시 해봐요.,,2
+any,"아무, 어떤",det,,,Any book is fine.,어떤 책이든 좋아요.,,2
+ask,묻다,verb,,,Ask your teacher.,선생님께 물어보세요.,,2
+because,왜냐하면,conj,,,I smile because I’m happy.,나는 행복해서 미소 지어요.,,2
+every,모든,det,,,Every day I read.,나는 매일 읽어요.,,2
+from,~에서,prep,,,I am from Korea.,저는 한국에서 왔어요.,,2
+give,주다,verb,,,"Give me a pen, please.",펜을 주세요.,,2
+just,"바로, 그냥",adv,,,Just a moment.,잠시만요.,,2
+know,알다,verb,,,I know the answer.,나는 답을 알아요.,,2
+let,~하게 하다,verb,,,Let me help you.,제가 도와줄게요.,,2
+old,오래된/나이든,adj,,,An old book.,오래된 책.,,2
+over,~위에/넘어,prep,,,Jump over the rope.,줄을 뛰어넘어요.,,2
+put,놓다,verb,,,Put it here.,여기에 놓으세요.,,2
+some,몇몇,det,,,Some apples.,사과 몇 개.,,2
+take,가져가다/데려가다,verb,,,Take the bus.,버스를 타요.,,2
+thank,감사하다,verb,,,Thank you.,고맙습니다.,,2
+then,그때/그러면,adv,,,Then we eat.,그때 우리는 먹어요.,,2
+think,생각하다,verb,,,Think first.,먼저 생각해요.,,2
+walk,걷다,verb,,,We walk to school.,우리는 학교까지 걸어요.,,2
+always,항상,adv,,,I always brush my teeth.,나는 항상 양치질해요.,,3
+around,주위에,prep,,,Look around you.,주위를 둘러보세요.,,3
+before,~전에,prep,,,Wash hands before meals.,식사 전에 손을 씻어요.,,3
+both,둘 다,det,,,Both are good.,둘 다 좋아요.,,3
+buy,사다,verb,,,Buy some milk.,우유를 좀 사요.,,3
+cold,추운,adj,,,A cold day.,추운 날.,,3
+does,do의 3인칭단수,verb,,,He does homework.,그는 숙제를 해요.,,3
+fast,빠른/빨리,adj/adv,,,Run fast.,빨리 달려요.,,3
+first,첫 번째,adj,,,My first day.,나의 첫날.,,3
+found,찾았다,verb(past),,,I found my pen.,나는 펜을 찾았어요.,,3
+green,초록색의,adj,,,Green leaves.,초록 잎.,,3
+its,그것의,det,,,The dog wags its tail.,개는 꼬리를 흔들어요.,,3
+many,많은,det,,,Many friends.,많은 친구들.,,3
+read,읽다,verb,,,Read this book.,이 책을 읽어요.,,3
+right,오른쪽/맞는,adj,,,Turn right.,오른쪽으로 도세요.,,3
+sing,노래하다,verb,,,Sing a song.,노래를 불러요.,,3
+sit,앉다,verb,,,Sit on the chair.,의자에 앉아요.,,3
+sleep,자다,verb,,,Time to sleep.,잘 시간이에요.,,3
+tell,말하다,verb,,,Tell me a story.,이야기를 해줘요.,,3
+wash,씻다,verb,,,Wash your face.,얼굴을 씻어요.,,3
+about,~에 대하여,prep,,,Talk about animals.,동물에 대해 이야기해요.,,4
+better,더 나은,adj,,,Feel better soon.,빨리 나아져요.,,4
+bring,가져오다,verb,,,Bring your bag.,가방을 가져와요.,,4
+carry,나르다,verb,,,Carry the box.,상자를 나르세요.,,4
+clean,깨끗한/청소하다,adj/verb,,,Clean your room.,방을 청소해요.,,4
+cut,자르다,verb,,,Cut the paper.,종이를 잘라요.,,4
+draw,그리다,verb,,,Draw a cat.,고양이를 그려요.,,4
+drink,마시다,verb,,,Drink water.,물을 마셔요.,,4
+eight,여덟,num,,,Eight apples.,사과 여덟 개.,,4
+fall,떨어지다/가을,verb/noun,,,Leaves fall in fall.,가을에 잎이 떨어져요.,,4
+full,가득한,adj,,,The glass is full.,컵이 가득해요.,,4
+grow,자라다,verb,,,Plants grow.,식물이 자라요.,,4
+hold,잡다,verb,,,Hold my hand.,내 손을 잡아요.,,4
+laugh,웃다,verb,,,We laugh together.,우리는 함께 웃어요.,,4
+light,빛/가벼운,noun/adj,,,The light is on.,불이 켜져 있어요.,,4
+long,긴/오래,adj/adv,,,A long line.,긴 줄.,,4
+much,많이/많은,adv/det,,,Thank you very much.,정말 고마워요.,,4
+never,절대로 ~않다,adv,,,I never lie.,나는 절대 거짓말하지 않아요.,,4
+only,오직,adv,,,"Only water, please.",물만 주세요.,,4
+together,함께,adv,,,We play together.,우리는 함께 놀아요.,,4
+animal,동물,noun,,,My favorite animal is a dog.,내가 좋아하는 동물은 개예요.,,5
+answer,"답, 대답하다",noun/verb,,,Answer the question.,질문에 대답해요.,,5
+birthday,생일,noun,,,Happy birthday!,생일 축하해요!,,5
+busy,바쁜,adj,,,Dad is busy today.,아빠는 오늘 바빠요.,,5
+dangerous,위험한,adj,,,A dangerous road.,위험한 길.,,5
+different,다른,adj,,,A different color.,다른 색.,,5
+dinner,저녁식사,noun,,,Dinner is ready.,저녁이 준비됐어요.,,5
+exercise,운동(하다),noun/verb,,,We exercise outside.,우리는 밖에서 운동해요.,,5
+favorite,가장 좋아하는,adj,,,My favorite food.,내가 가장 좋아하는 음식.,,5
+history,역사,noun,,,I like history.,나는 역사를 좋아해요.,,5
+important,중요한,adj,,,This is important.,이것은 중요해요.,,5
+interesting,흥미로운,adj,,,An interesting book.,흥미로운 책.,,5
+nature,자연,noun,,,Nature is beautiful.,자연은 아름다워요.,,5
+pattern,무늬/패턴,noun,,,A pattern on the shirt.,셔츠의 무늬.,,5
+planet,행성,noun,,,Earth is a planet.,지구는 행성이에요.,,5
+problem,문제,noun,,,Solve the problem.,문제를 풀어요.,,5
+science,과학,noun,,,Science class.,과학 수업.,,5
+talent,재능,noun,,,She has a talent for music.,그녀는 음악에 재능이 있어요.,,5
+usually,보통,adv,,,I usually walk to school.,나는 보통 걸어서 학교에 가요.,,5
+village,마을,noun,,,A small village.,작은 마을.,,5
+ability,능력,noun,,,The ability to learn.,배우는 능력.,,6
+adult,어른,noun,,,An adult helps us.,어른이 우리를 도와요.,,6
+adventure,모험,noun,,,A fun adventure.,재미있는 모험.,,6
+compare,비교하다,verb,,,Compare the two.,둘을 비교하세요.,,6
+create,창조하다,verb,,,Create a poster.,포스터를 만들어요.,,6
+culture,문화,noun,,,Korean culture.,한국 문화.,,6
+debate,토론(하다),noun/verb,,,We have a debate.,우리는 토론을 해요.,,6
+describe,묘사하다,verb,,,Describe your friend.,친구를 묘사하세요.,,6
+environment,환경,noun,,,Protect the environment.,환경을 보호해요.,,6
+experience,경험,noun,,,Work experience.,일한 경험.,,6
+health,건강,noun,,,Health is important.,건강은 중요해요.,,6
+invent,발명하다,verb,,,Invent a new game.,새 게임을 발명해요.,,6
+natural,자연의/자연스러운,adj,,,Natural beauty.,자연의 아름다움.,,6
+opinion,의견,noun,,,Share your opinion.,네 의견을 말해봐요.,,6
+pollution,오염,noun,,,Air pollution.,대기 오염.,,6
+population,인구,noun,,,The population grows.,인구가 증가해요.,,6
+project,프로젝트,noun,,,A science project.,과학 프로젝트.,,6
+solution,해결책,noun,,,Find a solution.,해결책을 찾아요.,,6
+technology,기술,noun,,,New technology.,새로운 기술.,,6
+tradition,전통,noun,,,A family tradition.,가족 전통.,,6
